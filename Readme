@@ -1,0 +1,80 @@
+📘 Repositório de Técnicas de Programação
+
+Este repositório foi criado para armazenar e gerenciar todas as atividades relacionadas à disciplina de Técnicas de Programação.
+
+📋 Sobre
+
+Este é um repositório acadêmico destinado exclusivamente para:
+
+· Exercícios de programação
+· Implementação de algoritmos
+· Desenvolvimento de projetos da disciplina
+· Prática de técnicas de desenvolvimento de software
+
+🎯 Objetivos
+
+· Aplicar conceitos teóricos na prática
+· Desenvolver habilidades de resolução de problemas
+· Praticar versionamento de código com Git
+· Documentar a evolução do aprendizado
+
+🛠️ Tecnologias Utilizadas
+
+· Linguagens: Python, Java, JavaScript (ou outras que você utilizar)
+· Ferramentas: Git, VS Code, IntelliJ IDEA
+· Plataforma: GitHub
+
+📂 Estrutura do Repositório
+
+```
+├── atividades/          # Exercícios e listas de exercícios
+│   ├── lista-01/       # Primeira lista de exercícios
+│   └── lista-02/       # Segunda lista de exercícios
+├── projetos/           # Projetos maiores
+│   ├── projeto-01/     # Primeiro projeto
+│   └── projeto-02/     # Segundo projeto
+├── exemplos/           # Códigos exemplares
+├── documentos/         # Material de apoio e anotações
+└── README.md           # Este arquivo
+```
+
+📝 Como Utilizar
+
+1. Clone este repositório:
+
+```bash
+git clone https://github.com/seu-usuario/tecnicas-programacao.git
+```
+
+1. Navegue até o diretório do projeto:
+
+```bash
+cd tecnicas-programacao
+```
+
+1. Execute os arquivos conforme necessário para cada linguagem.
+
+🔄 Controle de Versão
+
+Este repositório segue o fluxo de trabalho baseado em branches:
+
+· main: Versão estável do código
+· develop: Desenvolvimento contínuo
+· Branches específicas para cada atividade/feature
+
+👨‍💻 Autor
+
+[Nome do Estudante] - [Curso] - [Instituição de Ensino]
+
+📞 Contato
+
+· Email: [seu-email@instituicao.edu]
+· LinkedIn: [link para seu perfil]
+
+📄 Licença
+
+Este projeto é para fins exclusivamente acadêmicos e não possui licença específica.
+
+---
+
+Nota: Este repositório é mantido para atividades da disciplina de Técnicas de Programação do curso de [Nome do Curso].
